@@ -1,0 +1,28 @@
+{
+  "name": "EgoLite",
+  "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents without disturbing you. Zero cost, zero config. Agents multitask in isolated Spaces.",
+  "tags": [
+    "browser",
+    "ai-agent",
+    "automation",
+    "macos"
+  ],
+  "use_cases": [
+    "AI浏览器自动化",
+    "Agent并行任务",
+    "登录态共享",
+    "网页抓取"
+  ],
+  "source": "https://github.com/citrolabs/ego-lite",
+  "cover": "cover.svg",
+  "md5": "8ccd35aaaf497a9f1bb49e63eb708bcf",
+  "type": "开发工具",
+  "version": "1.0.0",
+  "author": "citrolabs",
+  "license": "MIT",
+  "display_name": "Ego Lite AI浏览器",
+  "display_description": "为AI Agent设计的并行浏览器，零成本零配置，Agent在独立空间中运行",
+  "scope": "global",
+  "slug": "ego-lite",
+  "source_url": "https://github.com/citrolabs/ego-lite"
+}
